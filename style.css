@@ -71,7 +71,7 @@ body {
     padding: 10px;
     display: flex;
     border-bottom: black 1px solid;
-    ;
+
     justify-content: space-around;
 }
 
@@ -86,7 +86,7 @@ body {
     background-color: transparent;
     color: #8a2dc6;
     cursor: pointer;
-    border: solid gray 1px
+    border: solid gray 1px;
 }
 
 .sale-image{
@@ -134,7 +134,9 @@ body {
 }
 
 .course-card {
-    width: 350px
+  margin:5px;
+    flex-grow: 1;
+    flex-basis: 20%;
 }
 
 .course-card img {
@@ -196,3 +198,15 @@ body {
     justify-content: space-between;
 }
 
+/*Media Queries*/
+@media (max-width:800px){
+    body{
+        font-size: 10px;
+    }
+}
+
+@media(max-width:500px){
+    .course-card{
+        flex-basis: 40%;
+    }
+}
